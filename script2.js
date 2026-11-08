@@ -24,14 +24,14 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Add image paths here (front/back will show the same image for matching)
     const images = [
-        'static/1.jpg',
-        'static/2.jpg',
-        'static/3.jpg',
-        'static/4.jpg',
-        'static/5.jpg',
-        'static/6.jpg',
-        'static/7.jpg',
-        'static/8.jpg'
+        '1.jpg',
+        '2.jpg',
+        '3.jpg',
+        '4.jpg',
+        '5.jpg',
+        '6.jpg',
+        '7.jpg',
+        '8.jpg'
     ];
 
     function initGame() {
